@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SnapPad 개인정보처리방침</title>
+<style>
+:root { color-scheme: light dark; --bg: #fafafa; --fg: #171717; --line: #e5e5e5; --link: #2f6fed; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #171717; --fg: #f5f5f5; --line: #333; --link: #6c9bff; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); word-break: keep-all; overflow-wrap: anywhere;
+  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans KR", "Malgun Gothic", sans-serif; }
+main { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { margin: 0 0 16px; font-size: 26px; line-height: 1.35; }
+h2 { margin: 36px 0 8px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 19px; }
+p { margin: 8px 0; }
+ul { margin: 8px 0; padding-left: 20px; }
+li { margin: 4px 0; }
+dl { display: grid; grid-template-columns: minmax(6em, 26%) 1fr; gap: 10px 16px; margin: 12px 0; }
+dt { font-weight: 700; }
+dd { margin: 0; }
+a { color: var(--link); }
+</style>
+</head>
+<body>
+<main>
+<h1>SnapPad 개인정보처리방침</h1>
+<p>SnapPad가 다루는 정보와 그 정보를 보관하고 지우는 방법입니다.</p>
+<p>메모, 사진, 음성은 기기 안에만 저장하며 개발자에게 보내지 않습니다. 개발자가 운영하는 서버가 없고, 광고와 사용 통계 수집 기능도 없습니다.</p>
+<h2>수집하는 정보</h2>
+<p>개발자가 수집하는 정보는 없습니다. 앱은 기기 안에서 아래 정보를 사용합니다.</p>
+<dl>
+<dt>메모</dt><dd>사용자가 쓴 글과 제목, 폴더, 태그, 만든 시각과 고친 시각을 저장합니다.</dd>
+<dt>사진</dt><dd>앱에서 찍거나 사용자가 고른 사진, 다른 앱에서 공유받은 사진을 저장합니다.</dd>
+<dt>음성</dt><dd>말소리를 기기 안에서 글로 바꾸고 글만 저장합니다. 모델이 없거나 받아쓰기에 실패하면 음성을 대기 음성으로 저장하고, 글로 바꾼 뒤 지웁니다.</dd>
+<dt>위치</dt><dd>사용자가 「촬영할 때 위치 기록」을 켠 때만 찍은 자리의 좌표를 사진 파일에 넣습니다. 처음에는 꺼져 있습니다. 좌표는 기기의 위치 서비스에서 받습니다. 가져오거나 공유받은 사진에 이미 들어 있는 위치는 그대로 둡니다.</dd>
+<dt>생체 인증</dt><dd>지문이나 얼굴 확인은 Android가 처리하고, 앱은 확인 결과만 받습니다. 생체 정보는 앱이 볼 수 없습니다.</dd>
+<dt>설정</dt><dd>고른 모델, 촬영 옵션, 저장할 폴더 등을 저장합니다.</dd>
+</dl>
+<h2>외부로 보내는 정보</h2>
+<p>인터넷 연결은 사용자가 받아쓰기 모델을 받을 때만 씁니다. 모델 파일은 Hugging Face(huggingface.co)와 GitHub(github.com)에서 받으며, 이때 두 서비스가 이 기기의 IP 주소와 요청한 파일을 볼 수 있습니다. 메모, 사진, 음성, 위치는 보내지 않습니다. 두 서비스의 정보 처리는 각 서비스의 처리방침을 따릅니다.</p>
+<h2>다른 앱에 넘기는 정보</h2>
+<p>사용자가 아래 기능을 쓸 때만 넘깁니다. 넘긴 뒤의 처리는 받은 앱의 처리방침을 따릅니다.</p>
+<dl>
+<dt>공유</dt><dd>고른 메모의 글과 사진을 사용자가 고른 앱에 넘깁니다. 사진의 위치 정보는 사용자가 넣기로 고른 때만 들어갑니다.</dd>
+<dt>폴더에 저장</dt><dd>잠그지 않은 메모와 사진을 사용자가 고른 폴더에 암호화하지 않고 저장합니다. 사진에 기록된 위치도 들어갑니다. 그 폴더를 읽는 앱이나 동기화 앱이 볼 수 있습니다.</dd>
+<dt>내보내기</dt><dd>사용자가 만든 백업과 zip 파일을 고른 폴더나 앱에 넘깁니다. zip 파일은 암호화하지 않으며 사진에 기록된 위치도 들어갑니다.</dd>
+<dt>지도, 링크</dt><dd>사진의 좌표를 지도 앱에, 메모 속 웹 주소를 브라우저에 넘깁니다.</dd>
+<dt>복사</dt><dd>사용자가 복사한 글과 복구 코드를 기기의 클립보드에 넣습니다.</dd>
+<dt>홈 화면 위젯</dt><dd>새 메모를 넣을 폴더의 이름을 홈 화면에 보입니다.</dd>
+</dl>
+<h2>권한</h2>
+<dl>
+<dt>카메라</dt><dd>사진 찍기</dd>
+<dt>마이크</dt><dd>말소리를 글로 바꾸기, 음성 녹음</dd>
+<dt>위치(선택)</dt><dd>사진에 찍은 자리 기록</dd>
+<dt>생체 인증(선택)</dt><dd>잠긴 폴더 열기</dd>
+<dt>인터넷</dt><dd>받아쓰기 모델 받기</dd>
+</dl>
+<p>위치와 생체 인증을 쓰지 않아도 다른 기능을 모두 쓸 수 있습니다. 허용한 카메라, 마이크, 위치 권한은 Android 설정에서 언제든지 끌 수 있습니다.</p>
+<h2>보관과 삭제</h2>
+<p>저장한 정보는 사용자가 지우거나 앱을 삭제할 때까지 기기에 남습니다.</p>
+<dl>
+<dt>메모, 사진, 글</dt><dd>지우면 「최근 삭제」에 30일 동안 남고 그 뒤 지워집니다. 「최근 삭제」에서 바로 영구 삭제할 수도 있습니다.</dd>
+<dt>사진 위치</dt><dd>사진 정보에서 위치만 지울 수 있습니다.</dd>
+<dt>전체</dt><dd>Android 설정에서 앱 저장공간을 지우거나 앱을 삭제합니다.</dd>
+</dl>
+<p>「폴더에 저장」으로 쓴 파일과 내보낸 파일은 앱을 삭제해도 남으므로 파일 앱에서 따로 지워야 합니다.</p>
+<h2>안전한 처리</h2>
+<ul>
+<li>메모와 사진은 다른 앱이 읽을 수 없는 앱 전용 공간에 둡니다.</li>
+<li>잠근 폴더의 메모 제목, 글, 사진, 대기 음성은 암호화합니다. 비밀번호와 복구 코드는 개발자도 알 수 없어, 둘 다 잃으면 되살릴 수 없습니다.</li>
+<li>모델 파일은 암호화된 연결(https)로 받습니다.</li>
+<li>Android의 클라우드 백업과 기기 간 이전에 포함하지 않습니다.</li>
+</ul>
+<h2>처리방침 변경</h2>
+<p>이 처리방침은 2026년 12월 26일에 작성했습니다. 내용이 바뀌면 앱 업데이트와 함께 앱 안의 본문과 공개 웹 페이지를 고칩니다.</p>
+<h2>개발자와 문의처</h2>
+<dl>
+<dt>개발자</dt><dd>Plastic Hat</dd>
+<dt>이메일</dt><dd><a href="mailto:sosnsg@gmail.com">sosnsg@gmail.com</a></dd>
+<dt>웹 주소</dt><dd><a href="https://555cider.github.io/legal/snap-pad/privacy/">https://555cider.github.io/legal/snap-pad/privacy/</a></dd>
+</dl>
+</main>
+</body>
+</html>
