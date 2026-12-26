@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plain 런처 개인정보처리방침</title>
+<style>
+:root { color-scheme: light dark; --bg: #fafafa; --fg: #171717; --mut: #6b6b6b; --line: #e5e5e5; --link: #2f6fed; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #171717; --fg: #f5f5f5; --mut: #a3a3a3; --line: #333; --link: #6c9bff; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); word-break: keep-all; overflow-wrap: anywhere;
+  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans KR", "Malgun Gothic", sans-serif; }
+main { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { margin: 0 0 16px; font-size: 26px; line-height: 1.35; }
+h2 { margin: 36px 0 8px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 19px; }
+p { margin: 8px 0; }
+ul { margin: 8px 0; padding-left: 20px; }
+li { margin: 4px 0; }
+dl { display: grid; grid-template-columns: minmax(6em, 26%) 1fr; gap: 10px 16px; margin: 12px 0; }
+dt { font-weight: 700; }
+dd { margin: 0; }
+a { color: var(--link); }
+nav { margin-bottom: 20px; font-size: 14px; }
+.apps { list-style: none; padding: 0; }
+.apps li { margin: 0; border-top: 1px solid var(--line); }
+.apps li:last-child { border-bottom: 1px solid var(--line); }
+.apps a { display: block; padding: 14px 4px; color: inherit; text-decoration: none; }
+.apps a:hover, .apps a:focus-visible { color: var(--link); text-decoration: underline; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="index.html">Plain 앱 목록</a></nav>
+<h1>Plain 런처 개인정보처리방침</h1>
+<p>Plain 런처가 다루는 정보와 그 정보를 보관하고 지우는 방법입니다.</p>
+<p>이 앱은 인터넷 권한이 없습니다. 개발자가 운영하는 서버가 없어 개발자에게 전송되는 정보도 없습니다. 광고와 사용 통계 수집 기능도 없습니다.</p>
+<h2>수집하는 정보</h2>
+<p>개발자가 수집하는 정보는 없습니다. 홈 화면을 보여 주는 데 아래 정보를 사용합니다.</p>
+<dl>
+<dt>설치된 앱</dt><dd>이름과 아이콘을 읽어 앱 목록과 검색 결과로 보여 줍니다.</dd>
+<dt>홈 배치</dt><dd>홈에 둔 앱, 폴더, 바로가기, 위젯의 자리, 숨긴 앱, 바꾼 이름을 기기 안에 저장합니다.</dd>
+<dt>앱 실행 기록</dt><dd>이 런처에서 연 앱과 시각을 최근 30회까지 기기 안에 저장해 최근 앱과 검색 순서에 씁니다. 최근 앱 표시를 꺼도 검색 순서에 쓰려고 저장합니다.</dd>
+<dt>알림</dt><dd>알림 점, 알림 요약, 재생 중 표시를 켰을 때만 어느 앱의 알림이 언제 왔는지 확인합니다. 알림의 제목과 본문은 읽지 않으며 저장하지 않습니다.</dd>
+<dt>재생 정보</dt><dd>재생 중 표시를 켰을 때만 재생하는 앱이 알린 제목과 음악가를 보여 주고 저장하지 않습니다.</dd>
+<dt>일정</dt><dd>일정 표시를 켰을 때만 캘린더의 제목과 시각을 보여 주고 저장하지 않습니다.</dd>
+</dl>
+<h2>다른 앱에 넘기는 정보</h2>
+<p>사용자가 동작을 선택했을 때 필요한 정보만 넘깁니다.</p>
+<dl>
+<dt>웹이나 스토어에서 검색</dt><dd>앱 검색칸에 입력한 말을 브라우저나 스토어 앱에 전달</dd>
+<dt>일정 열기</dt><dd>고른 일정을 캘린더 앱에 전달</dd>
+<dt>홈 배치 내보내기</dt><dd>홈 배치, 숨긴 앱, 바꾼 이름을 사용자가 고른 위치에 파일로 저장. 앱 실행 기록은 넣지 않습니다.</dd>
+</dl>
+<h2>접근성 서비스</h2>
+<p>설정에서 「두 번 탭으로 화면 잠금」을 켤 때만 AccessibilityService API(접근성 서비스)를 사용합니다. 홈 빈 곳을 두 번 탭하면 화면을 잠그는 데만 쓰며, 화면 내용과 입력한 글을 읽지 않습니다. 이 서비스로 수집하거나 저장, 전송, 공유하는 정보가 없습니다. 설정에서 기능을 끄면 서비스도 꺼집니다.</p>
+<h2>권한</h2>
+<p>캘린더, 알림 접근, 접근성 서비스는 해당 기능을 켤 때만 묻고, 허용하지 않아도 홈 화면을 쓸 수 있습니다.</p>
+<dl>
+<dt>캘린더</dt><dd>홈에 일정 표시</dd>
+<dt>알림 접근</dt><dd>알림 점, 알림 요약, 재생 중 표시</dd>
+<dt>접근성 서비스</dt><dd>두 번 탭으로 화면 잠금</dd>
+<dt>알림 창 열기</dt><dd>홈에서 아래로 밀어 알림 창 표시</dd>
+<dt>앱 삭제 요청</dt><dd>앱을 삭제할 때 시스템 확인 창 표시</dd>
+<dt>알람 열기</dt><dd>시계 앱의 알람 목록 열기</dd>
+<dt>비공개 스페이스</dt><dd>기본 홈 앱일 때 비공개 스페이스의 앱 표시</dd>
+</dl>
+<h2>보관과 삭제</h2>
+<p>홈 배치와 설정은 사용자가 바꾸거나 앱을 삭제할 때까지 기기에 남습니다. 앱 실행 기록은 최근 30회까지만 남고, 기기에서 어떤 앱을 삭제하면 그 앱의 기록도 지워집니다.</p>
+<dl>
+<dt>홈에 둔 것</dt><dd>길게 눌러 제거</dd>
+<dt>숨긴 앱</dt><dd>설정의 「앱 표시」에서 해제</dd>
+<dt>알림, 일정, 재생 정보</dt><dd>설정에서 각 표시를 끄면 읽기를 멈춤</dd>
+<dt>앱 실행 기록과 전체</dt><dd>Android 설정에서 앱 저장공간을 지우거나 앱을 삭제</dd>
+</dl>
+<p>내보낸 파일은 앱을 삭제해도 남으므로 파일 앱에서 따로 지워야 합니다.</p>
+<h2>안전한 처리</h2>
+<ul>
+<li>저장한 정보는 다른 앱이 읽을 수 없는 앱 전용 공간에 둡니다. 앱이 따로 암호화하지는 않으며 내보낸 파일도 암호화되지 않습니다.</li>
+<li>클라우드 백업에 포함하지 않습니다. 새 기기로 옮길 때 Android의 기기 간 이전 기능을 쓰면 홈 배치, 설정, 앱 실행 기록이 옮겨집니다. 위젯은 옮겨지지 않습니다.</li>
+</ul>
+<h2>처리방침 변경</h2>
+<p>이 처리방침은 2026년 12월 26일에 작성했습니다. 내용이 바뀌면 앱 업데이트와 함께 앱 안의 본문과 공개 웹 페이지를 고칩니다.</p>
+<h2>개발자와 문의처</h2>
+<dl>
+<dt>개발자</dt><dd>Plastic Hat</dd>
+<dt>이메일</dt><dd><a href="mailto:sosnsg@gmail.com">sosnsg@gmail.com</a></dd>
+<dt>웹 주소</dt><dd><a href="https://555cider.github.io/legal/plain/privacy/">https://555cider.github.io/legal/plain/privacy/</a></dd>
+</dl>
+</main>
+</body>
+</html>

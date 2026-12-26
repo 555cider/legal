@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plain 음성 입력 개인정보처리방침</title>
+<style>
+:root { color-scheme: light dark; --bg: #fafafa; --fg: #171717; --mut: #6b6b6b; --line: #e5e5e5; --link: #2f6fed; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #171717; --fg: #f5f5f5; --mut: #a3a3a3; --line: #333; --link: #6c9bff; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); word-break: keep-all; overflow-wrap: anywhere;
+  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans KR", "Malgun Gothic", sans-serif; }
+main { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { margin: 0 0 16px; font-size: 26px; line-height: 1.35; }
+h2 { margin: 36px 0 8px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 19px; }
+p { margin: 8px 0; }
+ul { margin: 8px 0; padding-left: 20px; }
+li { margin: 4px 0; }
+dl { display: grid; grid-template-columns: minmax(6em, 26%) 1fr; gap: 10px 16px; margin: 12px 0; }
+dt { font-weight: 700; }
+dd { margin: 0; }
+a { color: var(--link); }
+nav { margin-bottom: 20px; font-size: 14px; }
+.apps { list-style: none; padding: 0; }
+.apps li { margin: 0; border-top: 1px solid var(--line); }
+.apps li:last-child { border-bottom: 1px solid var(--line); }
+.apps a { display: block; padding: 14px 4px; color: inherit; text-decoration: none; }
+.apps a:hover, .apps a:focus-visible { color: var(--link); text-decoration: underline; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="index.html">Plain 앱 목록</a></nav>
+<h1>Plain 음성 입력 개인정보처리방침</h1>
+<p>Plain 음성 입력이 다루는 정보와 그 정보를 보관하고 지우는 방법입니다.</p>
+<p>말소리는 기기 안에서 글로 바꾸며 외부로 보내지 않습니다. 개발자가 운영하는 서버가 없고, 광고와 사용 통계 수집 기능도 없습니다.</p>
+<h2>수집하는 정보</h2>
+<p>개발자가 수집하는 정보는 없습니다. 음성 입력에 아래 정보를 사용합니다.</p>
+<dl>
+<dt>말소리</dt><dd>음성 입력을 시작한 뒤의 소리를 글로 바꾸는 데만 씁니다. 메모리에서 처리하고 녹음 파일을 만들지 않습니다.</dd>
+<dt>받아쓴 글</dt><dd>사용 중인 입력칸이나 음성 입력을 요청한 앱에 전달합니다. 앱에 저장하지 않습니다.</dd>
+<dt>입력칸의 글</dt><dd>띄어쓰기와 되돌리기에 필요한 커서 앞 글만 확인하고 저장하지 않습니다.</dd>
+<dt>설정</dt><dd>고른 모델, 언어, 말이 끝났다고 보는 시간 등을 기기 안에 저장합니다.</dd>
+</dl>
+<h2>외부로 보내는 정보</h2>
+<p>인터넷 연결은 사용자가 음성 인식 모델을 받을 때만 씁니다. 모델 파일은 Hugging Face(huggingface.co)에서 받으며, 이때 Hugging Face가 이 기기의 IP 주소와 요청한 파일을 볼 수 있습니다. 말소리와 받아쓴 글은 보내지 않습니다. Hugging Face의 정보 처리는 그 서비스의 처리방침을 따릅니다.</p>
+<h2>다른 앱에 넘기는 정보</h2>
+<dl>
+<dt>입력칸이 있는 앱</dt><dd>받아쓴 글</dd>
+<dt>음성 입력을 요청한 앱</dt><dd>받아쓴 글, 받아쓰는 중의 글, 소리 크기</dd>
+<dt>Plain 키보드</dt><dd>받아쓴 글과 진행 상태</dd>
+</dl>
+<h2>권한</h2>
+<dl>
+<dt>마이크</dt><dd>음성 입력을 시작했을 때나 다른 앱이 음성 입력을 요청했을 때 말소리 듣기</dd>
+<dt>인터넷, 네트워크 연결 상태</dt><dd>모델 받기, 모바일 데이터 연결인지 확인</dd>
+<dt>알림</dt><dd>모델을 받는 동안의 진행 상태와 결과</dd>
+</dl>
+<h2>보관과 삭제</h2>
+<p>말소리와 받아쓴 글은 저장하지 않습니다. 설정과 모델 파일은 사용자가 지우거나 앱을 삭제할 때까지 기기에 남습니다.</p>
+<dl>
+<dt>모델</dt><dd>설정의 모델 목록에서 모델의 메뉴를 열어 「삭제」</dd>
+<dt>전체</dt><dd>Android 설정에서 앱 저장공간을 지우거나 앱을 삭제</dd>
+</dl>
+<p>입력칸에 들어간 글은 그 앱이 보관하므로 그 앱에서 지워야 합니다.</p>
+<h2>안전한 처리</h2>
+<ul>
+<li>설정과 모델 파일은 다른 앱이 읽을 수 없는 앱 전용 공간에 둡니다.</li>
+<li>모델 파일은 암호화된 연결(https)로 받습니다.</li>
+<li>클라우드 백업에 포함하지 않습니다. 새 기기로 옮길 때 Android의 기기 간 이전 기능을 쓰면 설정만 옮겨집니다.</li>
+</ul>
+<h2>처리방침 변경</h2>
+<p>이 처리방침은 2026년 12월 26일에 작성했습니다. 내용이 바뀌면 앱 업데이트와 함께 앱 안의 본문과 공개 웹 페이지를 고칩니다.</p>
+<h2>개발자와 문의처</h2>
+<dl>
+<dt>개발자</dt><dd>Plastic Hat</dd>
+<dt>이메일</dt><dd><a href="mailto:sosnsg@gmail.com">sosnsg@gmail.com</a></dd>
+<dt>웹 주소</dt><dd><a href="https://555cider.github.io/legal/plain/privacy/">https://555cider.github.io/legal/plain/privacy/</a></dd>
+</dl>
+</main>
+</body>
+</html>

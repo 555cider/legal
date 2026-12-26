@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plain 뷰어 개인정보처리방침</title>
+<style>
+:root { color-scheme: light dark; --bg: #fafafa; --fg: #171717; --mut: #6b6b6b; --line: #e5e5e5; --link: #2f6fed; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #171717; --fg: #f5f5f5; --mut: #a3a3a3; --line: #333; --link: #6c9bff; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); word-break: keep-all; overflow-wrap: anywhere;
+  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans KR", "Malgun Gothic", sans-serif; }
+main { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { margin: 0 0 16px; font-size: 26px; line-height: 1.35; }
+h2 { margin: 36px 0 8px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 19px; }
+p { margin: 8px 0; }
+ul { margin: 8px 0; padding-left: 20px; }
+li { margin: 4px 0; }
+dl { display: grid; grid-template-columns: minmax(6em, 26%) 1fr; gap: 10px 16px; margin: 12px 0; }
+dt { font-weight: 700; }
+dd { margin: 0; }
+a { color: var(--link); }
+nav { margin-bottom: 20px; font-size: 14px; }
+.apps { list-style: none; padding: 0; }
+.apps li { margin: 0; border-top: 1px solid var(--line); }
+.apps li:last-child { border-bottom: 1px solid var(--line); }
+.apps a { display: block; padding: 14px 4px; color: inherit; text-decoration: none; }
+.apps a:hover, .apps a:focus-visible { color: var(--link); text-decoration: underline; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="index.html">Plain 앱 목록</a></nav>
+<h1>Plain 뷰어 개인정보처리방침</h1>
+<p>Plain 뷰어가 다루는 정보와 그 정보를 보관하고 지우는 방법입니다.</p>
+<p>이 앱은 인터넷 권한이 없어 파일을 외부로 보내지 않습니다. 개발자가 운영하는 서버가 없고, 광고와 사용 통계 수집 기능도 없습니다.</p>
+<h2>수집하는 정보</h2>
+<p>개발자가 수집하는 정보는 없습니다. 파일을 보여 주는 데 아래 정보를 사용합니다.</p>
+<dl>
+<dt>연 파일</dt><dd>사용자가 고르거나 다른 앱에서 연 파일의 내용을 읽어 화면에 보여 줍니다.</dd>
+<dt>최근 파일</dt><dd>이름, 위치, 종류, 크기, 연 시각, 읽던 자리를 기기 안에 저장합니다. 파일 내용은 저장하지 않습니다.</dd>
+<dt>사진 정보</dt><dd>사진 파일에 든 촬영 정보와 촬영 위치를 사진 정보 화면에 보여 줍니다.</dd>
+<dt>설정</dt><dd>글자 크기, 줄 바꿈, 화면 켜 두기 등을 기기 안에 저장합니다.</dd>
+</dl>
+<p>문서가 외부 주소에서 불러오도록 만든 그림은 받지 않습니다. 문서의 암호는 저장하지 않습니다.</p>
+<h2>다른 앱에 넘기는 정보</h2>
+<p>사용자가 동작을 선택했을 때 필요한 정보만 넘깁니다.</p>
+<dl>
+<dt>공유와 다른 앱으로 열기</dt><dd>파일을 읽을 수 있는 권한</dd>
+<dt>배경화면·연락처 사진으로 설정</dt><dd>사진을 읽을 수 있는 권한</dd>
+<dt>인쇄</dt><dd>문서 내용을 시스템 인쇄 기능에 전달</dd>
+<dt>지도</dt><dd>사진의 촬영 위치와 파일 이름을 지도 앱에 전달</dd>
+<dt>링크 열기</dt><dd>문서에 든 주소를 브라우저 등에 전달</dd>
+<dt>복사</dt><dd>고른 글이나 주소를 클립보드에 저장</dd>
+</dl>
+<h2>권한</h2>
+<p>사용하는 권한이 없습니다. 사용자가 고르거나 다른 앱에서 연 파일만 읽을 수 있습니다.</p>
+<h2>보관과 삭제</h2>
+<p>최근 파일은 최신 100개를 목록에 보관하고, 목록에 보이지 않는 파일의 읽던 자리도 100개까지 따로 보관합니다. 고정한 파일은 개수에서 빠지며 지울 때까지 남습니다. 파일을 읽거나 인쇄할 때 만든 임시 사본은 작업이 끝나면 지우고, 도중에 남은 것은 다음 실행이나 인쇄 때 지웁니다.</p>
+<dl>
+<dt>하나</dt><dd>최근 파일의 메뉴에서 「목록에서 삭제」</dd>
+<dt>고정한 파일 외 전부</dt><dd>더보기의 「최근 파일 기록 삭제」</dd>
+<dt>전체</dt><dd>Android 설정에서 앱 저장공간을 지우거나 앱을 삭제</dd>
+</dl>
+<p>기록을 지워도 원본 파일은 지워지지 않습니다.</p>
+<h2>안전한 처리</h2>
+<ul>
+<li>최근 파일 기록과 설정은 다른 앱이 읽을 수 없는 앱 전용 공간에 둡니다.</li>
+<li>클라우드 백업과 새 기기로의 자동 이전에 포함하지 않습니다.</li>
+</ul>
+<h2>처리방침 변경</h2>
+<p>이 처리방침은 2026년 12월 26일에 작성했습니다. 내용이 바뀌면 앱 업데이트와 함께 앱 안의 본문과 공개 웹 페이지를 고칩니다.</p>
+<h2>개발자와 문의처</h2>
+<dl>
+<dt>개발자</dt><dd>Plastic Hat</dd>
+<dt>이메일</dt><dd><a href="mailto:sosnsg@gmail.com">sosnsg@gmail.com</a></dd>
+<dt>웹 주소</dt><dd><a href="https://555cider.github.io/legal/plain/privacy/">https://555cider.github.io/legal/plain/privacy/</a></dd>
+</dl>
+</main>
+</body>
+</html>
