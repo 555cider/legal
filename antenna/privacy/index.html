@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>안테나 개인정보 처리방침</title>
+<style>
+:root { color-scheme: light dark; --bg: #fafafa; --fg: #171717; --mut: #6b6b6b; --line: #e5e5e5; --link: #2f6fed; }
+@media (prefers-color-scheme: dark) { :root { --bg: #171717; --fg: #f5f5f5; --mut: #a3a3a3; --line: #333; --link: #6c9bff; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); word-break: keep-all; overflow-wrap: anywhere;
+  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans KR", "Malgun Gothic", sans-serif; }
+main { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { margin: 0 0 16px; font-size: 26px; line-height: 1.35; }
+h2 { margin: 36px 0 8px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 19px; }
+p { margin: 8px 0; }
+dl { display: grid; grid-template-columns: minmax(7em, 26%) 1fr; gap: 10px 16px; margin: 12px 0; }
+dt { font-weight: 700; }
+dd { margin: 0; }
+a { color: var(--link); }
+</style>
+</head>
+<body>
+<main>
+<h1>안테나 개인정보 처리방침</h1>
+<p>안테나가 다루는 정보와 그 정보를 보관하고 지우는 방법입니다.</p>
+<p>개발자가 운영하는 서버가 없어 개발자에게 전송되는 정보는 없습니다. 광고와 사용 통계 수집 기능도 없습니다.</p>
+<h2>기기 안에 저장하는 정보</h2>
+<p>개발자가 수집하는 정보는 없습니다. 아래 정보는 네트워크 상태를 보여 주고 지난 결과와 비교하는 데만 쓰며 이 기기 안에 저장합니다.</p>
+<dl>
+<dt>연결한 네트워크</dt><dd>Wi-Fi 이름, 접속 장치 주소(BSSID), 공유기와 DNS 서버 주소, 주소 대역</dd>
+<dt>같은 네트워크의 기기</dt><dd>기기 이름, IP 주소, MAC 주소, 제조사와 종류, 처음과 마지막으로 본 때, 직접 붙인 이름</dd>
+<dt>연결 감시 기록</dt><dd>끊긴 때와 길이, 응답 시간, 신호 세기, Wi-Fi 연결 변화</dd>
+<dt>진단과 점검 기록</dt><dd>입력한 주소와 결과, 속도, 방 이름과 신호 세기</dd>
+<dt>서버 목록</dt><dd>이름, 주소, 사용자 이름, 서버 지문. 암호와 키는 저장을 고른 때만 Android 보안 저장소의 키로 암호화해 보관</dd>
+<dt>위젯</dt><dd>마지막으로 확인한 네트워크 상태와 공인 IP</dd>
+</dl>
+<h2>외부로 보내는 정보</h2>
+<p>인터넷 접속은 아래 기능을 사용할 때만 합니다. 접속을 받는 서버는 이 기기의 공인 IP 주소를 볼 수 있으며, 받는 쪽의 정보 처리는 각 서비스의 처리방침을 따릅니다.</p>
+<dl>
+<dt>공인 IP 확인</dt><dd>ipify에 접속하고, 응답이 없으면 Cloudflare에 접속합니다. 위젯과 모바일 데이터의 다시 확인 단추도 같습니다.</dd>
+<dt>속도 측정</dt><dd>Cloudflare와 시험용 데이터를 주고받습니다.</dd>
+<dt>사이트 진단</dt><dd>입력한 사이트에 접속하고, 비교를 위해 Cloudflare DNS(1.1.1.1)에도 이름을 묻습니다.</dd>
+<dt>DNS 조회</dt><dd>입력한 이름을 이 네트워크의 DNS 서버와 Cloudflare(1.1.1.1), Google(8.8.8.8) DNS에 묻습니다.</dd>
+<dt>도메인·IP 정보</dt><dd>입력한 도메인이나 IP 주소를 그 주소를 관리하는 등록 기관에 묻습니다.</dd>
+<dt>공유기 점검</dt><dd>DNS 가로채기 확인을 누르면 Cloudflare DNS 등에 정해진 이름을 묻습니다.</dd>
+<dt>인터넷 연결 확인</dt><dd>연결 감시, 연결 점검, 위젯과 모바일 데이터의 다시 확인 단추는 이 네트워크의 DNS 서버에 Google의 연결 확인용 이름을 묻습니다. 연결 감시는 켜 둔 동안 5초마다 묻습니다.</dd>
+<dt>그 밖의 도구</dt><dd>Ping, 경로 추적, 포트 검사, 인증서, SNMP, iperf3, 서버 점검은 입력한 주소에 접속합니다. 이름과 주소를 서로 바꿀 때는 이 기기에 설정된 DNS 서버에 묻습니다.</dd>
+</dl>
+<p>nas.local처럼 안에서만 쓰는 이름과 사설 IP 주소는 Cloudflare와 Google DNS에 묻지 않습니다.</p>
+<h2>같은 네트워크로 보내는 정보</h2>
+<p>같은 네트워크의 기기를 찾으려고 앱을 열 때와 연결 감시를 켠 동안 15분마다 탐색 신호를 보냅니다. 위젯을 두면 앱을 열지 않아도 15분마다, 그리고 네트워크가 바뀔 때 공유기의 응답 시간과 공인 IP를 공유기에 묻습니다. 이 신호는 인터넷으로 나가지 않습니다.</p>
+<h2>다른 앱에 넘기는 정보</h2>
+<p>사용자가 동작을 선택했을 때 필요한 정보만 넘깁니다.</p>
+<dl>
+<dt>공유와 결과 복사</dt><dd>화면에 보인 결과. 주소와 네트워크 이름이 들어 있을 수 있습니다.</dd>
+<dt>기억한 기기 내보내기</dt><dd>네트워크와 기기 목록을 사용자가 고른 위치에 저장</dd>
+</dl>
+<h2>권한</h2>
+<p>모두 선택 권한이며, 허용하지 않아도 그 기능을 뺀 나머지는 쓸 수 있습니다.</p>
+<dl>
+<dt>위치</dt><dd>Android가 Wi-Fi 이름과 주변 Wi-Fi 목록을 읽는 데 요구합니다. Android 11 이하에서는 주변 블루투스 검색에도 필요합니다. 위도와 경도는 읽지 않습니다.</dd>
+<dt>근처 기기</dt><dd>주변 블루투스 기기 검색과 페어링</dd>
+<dt>알림</dt><dd>연결 감시 상태와 끊김, 새 기기 알림</dd>
+</dl>
+<h2>보관과 삭제</h2>
+<dl>
+<dt>네트워크와 기기</dt><dd>네트워크 20개, 네트워크마다 기기 300대까지. 「더 보기」의 「기억한 기기 삭제」. 위젯이 기억한 최근 Wi-Fi 8개의 이름과 주소도 함께 지워집니다.</dd>
+<dt>연결 감시 기록</dt><dd>최근 20회까지. 기록 탭에서 삭제</dd>
+<dt>진단 기록</dt><dd>최근 500건까지. 「더 보기」의 「진단 기록 삭제」</dd>
+<dt>최근 입력한 주소</dt><dd>8개까지. 도구 탭의 최근 주소에서 「전체 삭제」</dd>
+<dt>연결 점검 결과</dt><dd>최근 50건까지. 기록 탭에서 삭제</dd>
+<dt>서버</dt><dd>서버 목록에서 삭제. 저장한 암호와 키도 함께 지워집니다.</dd>
+<dt>전체</dt><dd>Android 설정에서 앱 저장공간을 지우거나 앱을 삭제</dd>
+</dl>
+<p>기록은 Google 계정 백업과 기기 이전에 포함되지 않습니다. 내보낸 파일은 앱을 삭제해도 남으므로 따로 지워야 합니다.</p>
+<h2>처리방침 변경</h2>
+<p>이 처리방침은 2026년 12월 27일에 작성했습니다. 내용이 바뀌면 앱 업데이트와 함께 앱 안의 본문과 공개 웹 페이지를 고칩니다.</p>
+<h2>개발자와 문의처</h2>
+<dl>
+<dt>개발자</dt><dd>Plastic Hat</dd>
+<dt>이메일</dt><dd><a href="mailto:sosnsg@gmail.com">sosnsg@gmail.com</a></dd>
+<dt>웹 주소</dt><dd><a href="https://555cider.github.io/legal/antenna/privacy/">https://555cider.github.io/legal/antenna/privacy/</a></dd>
+</dl>
+</main>
+</body>
+</html>
