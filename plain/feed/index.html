@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plain 소식</title>
+<style>
+:root { color-scheme: light dark; --bg: #fafafa; --fg: #171717; --mut: #6b6b6b; --line: #e5e5e5; --link: #2f6fed; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #171717; --fg: #f5f5f5; --mut: #a3a3a3; --line: #333; --link: #6c9bff; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); word-break: keep-all; overflow-wrap: anywhere;
+  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans KR", "Malgun Gothic", sans-serif; }
+main { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { margin: 0 0 16px; font-size: 26px; line-height: 1.35; }
+h2 { margin: 36px 0 8px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 19px; }
+p { margin: 8px 0; }
+ul { margin: 8px 0; padding-left: 20px; }
+li { margin: 4px 0; }
+dl { display: grid; grid-template-columns: minmax(6em, 26%) 1fr; gap: 10px 16px; margin: 12px 0; }
+dt { font-weight: 700; }
+dd { margin: 0; }
+a { color: var(--link); }
+nav { margin-bottom: 20px; font-size: 14px; }
+.apps { list-style: none; padding: 0; }
+.apps li { margin: 0; border-top: 1px solid var(--line); }
+.apps li:last-child { border-bottom: 1px solid var(--line); }
+.apps a { display: block; padding: 14px 4px; color: inherit; text-decoration: none; }
+.apps a:hover, .apps a:focus-visible { color: var(--link); text-decoration: underline; }
+</style>
+</head>
+<body>
+<main>
+<h1>Plain 소식</h1>
+<p>RSS 피드, 뉴스, 게시판의 새 글을 기기에서 직접 받아 모으고 키워드로 거르는 앱</p>
+<h2 id="contact">문의하기</h2>
+<p>Plain 소식의 오류, 소스, 출처 표시에 관한 문의를 이메일로 받습니다.</p>
+<dl>
+<dt>개발자</dt><dd>Plastic Hat</dd>
+<dt>이메일</dt><dd><a href="mailto:sosnsg@gmail.com">sosnsg@gmail.com</a></dd>
+</dl>
+<h2>글의 출처</h2>
+<p>Plain 소식은 여러 사이트가 공개한 글을 모아 보여 주는 앱이며, 글을 쓰거나 고치지 않습니다. 글마다 출처 이름이 표시되고 원문 페이지로 연결됩니다.</p>
+<p>글 내용의 정정과 삭제는 원문을 게시한 곳에 문의해야 합니다.</p>
+<h2>개인정보처리방침</h2>
+<p><a href="../privacy/feed.html">Plain 소식 개인정보처리방침</a></p>
+</main>
+</body>
+</html>
