@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photo Choice 개인정보처리방침</title>
+<style>
+:root { color-scheme: light dark; --bg: #fafafa; --fg: #171717; --line: #e5e5e5; --link: #2f6fed; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #171717; --fg: #f5f5f5; --line: #333; --link: #6c9bff; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); word-break: keep-all; overflow-wrap: anywhere;
+  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans KR", "Malgun Gothic", sans-serif; }
+main { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { margin: 0 0 16px; font-size: 26px; line-height: 1.35; }
+h2 { margin: 36px 0 8px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 19px; }
+p { margin: 8px 0; }
+dl { display: grid; grid-template-columns: minmax(6em, 26%) 1fr; gap: 10px 16px; margin: 12px 0; }
+dt { font-weight: 700; }
+dd { margin: 0; }
+a { color: var(--link); }
+</style>
+</head>
+<body>
+<main>
+<h1>Photo Choice 개인정보처리방침</h1>
+<p>Photo Choice가 다루는 정보와 그 정보를 보관하고 지우는 방법입니다.</p>
+<p>이 앱은 인터넷 권한이 없어 사진과 분석 결과를 외부로 보내지 않습니다. 개발자가 운영하는 서버가 없고, 광고와 사용 통계 수집 기능도 없습니다.</p>
+<h2>수집하는 정보</h2>
+<p>개발자가 수집하는 정보는 없습니다. 비슷한 사진을 묶고 추천 사진을 고르는 데 아래 정보를 기기 안에서만 사용합니다.</p>
+<dl>
+<dt>사진</dt><dd>허용한 사진을 읽어 선명도, 해상도, 노출, 노이즈와 서로 비슷한 정도를 계산합니다. 얼굴은 분석하지 않습니다.</dd>
+<dt>사진 정보</dt><dd>파일 이름, 형식, 크기, 해상도, 촬영한 때, 갤러리에 추가하고 수정한 때, 즐겨찾기 여부, 휴지통에 있는지와 지워질 때를 읽습니다. 폴더 이름은 스크린샷을 빼는 데만 사용합니다. 촬영 위치는 읽지 않습니다.</dd>
+<dt>분석 결과</dt><dd>사진마다 계산한 값과 서로 견주는 데 쓰는 가로세로 16칸의 밝기 값, 분석하지 못한 사진의 목록을 저장합니다. 사진 파일의 사본은 저장하지 않습니다.</dd>
+<dt>정리 기록</dt><dd>직접 바꾼 추천, 정리 완료한 묶음, 묶음에서 분리한 사진, 휴지통으로 옮기거나 복원한 기록을 저장합니다. 기록에는 옮긴 때, 사진 번호, 용량, 복원 여부가 들어갑니다.</dd>
+<dt>설정</dt><dd>분석 범위, 사진 권한을 거부한 상태, 분석하지 못한 사진을 다시 시도할지 정하는 데 쓰는 기기의 Android 빌드 이름을 저장합니다.</dd>
+</dl>
+<h2>다른 앱에 넘기는 정보</h2>
+<p>사용자가 아래 동작을 할 때만 넘깁니다.</p>
+<dl>
+<dt>갤러리 앱에서 열기</dt><dd>고른 사진을 읽을 수 있는 권한</dd>
+<dt>문의 메일</dt><dd>메일 앱에 앱 이름과 버전이 든 제목. 사진과 분석 결과는 넣지 않습니다.</dd>
+<dt>웹 주소 열기</dt><dd>앱 정보에서 누른 웹 주소를 브라우저에 전달</dd>
+</dl>
+<h2>권한</h2>
+<dl>
+<dt>사진</dt><dd>갤러리에서 비슷한 사진을 찾고 비교합니다. 일부 사진만 허용하면 허용한 사진만 분석합니다.</dd>
+</dl>
+<p>허용한 권한은 Android 설정에서 언제든지 끌 수 있습니다. 사진을 휴지통으로 옮기거나 복원할 때는 매번 Android의 확인 창을 거칩니다.</p>
+<h2>보관과 삭제</h2>
+<p>저장한 정보는 기기 안의 앱 전용 공간에 남습니다.</p>
+<p>아래 세 가지는 전체 사진을 허용한 상태로 전체 분석을 마칠 때 정리합니다. 갤러리에 사진이 한 장도 없으면 정리하지 않습니다.</p>
+<dl>
+<dt>분석 결과</dt><dd>갤러리에서 사라진 사진의 결과를 지웁니다.</dd>
+<dt>정리 기록</dt><dd>바꾼 추천은 묶음의 사진이 모두 사라지면 지웁니다. 정리 완료는 묶음의 사진이 모두 사라지고 완료한 지 30일이 지나면 지웁니다. 분리한 사진은 갤러리에서 보이지 않은 지 30일이 지나면 지웁니다.</dd>
+<dt>휴지통 이동 기록</dt><dd>최근 1,000건만 남깁니다.</dd>
+</dl>
+<p>아래는 사용자나 Android 시스템이 지웁니다.</p>
+<dl>
+<dt>전체</dt><dd>Android 설정에서 앱 저장공간을 지우거나 앱을 삭제합니다. 갤러리의 사진은 지워지지 않습니다.</dd>
+<dt>휴지통의 사진</dt><dd>Android 시스템 휴지통에서 보통 30일 동안 복원할 수 있고 그 뒤 시스템이 지웁니다. 기간은 기기에 따라 다를 수 있습니다.</dd>
+</dl>
+<h2>안전한 처리</h2>
+<p>저장한 정보는 다른 앱이 읽을 수 없는 앱 전용 공간에 둡니다. Google 계정 백업과 기기 이전에는 포함되지 않습니다.</p>
+<h2>처리방침 변경</h2>
+<p>이 처리방침은 2027년 1월 1일에 작성했습니다. 내용이 바뀌면 앱 업데이트와 함께 앱 안의 본문과 공개 웹 페이지를 고칩니다.</p>
+<h2>개발자와 문의처</h2>
+<dl>
+<dt>개발자</dt><dd>Plastic Hat</dd>
+<dt>이메일</dt><dd><a href="mailto:sosnsg@gmail.com">sosnsg@gmail.com</a></dd>
+<dt>웹 주소</dt><dd><a href="https://555cider.github.io/legal/photo-choice/privacy/">https://555cider.github.io/legal/photo-choice/privacy/</a></dd>
+</dl>
+</main>
+</body>
+</html>
